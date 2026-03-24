@@ -9,6 +9,8 @@ from database import init_db, SessionLocal, Device, CommandLog, BrowserEvent
 from models import AgentMessage
 from registry import ClientRegistry
 
+import utils.transport
+import utils.session
 print("LOADED CORRECT SERVER MAIN.PY")
 
 app = FastAPI(title="Office Endpoint Management Server")
